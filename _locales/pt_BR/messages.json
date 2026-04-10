@@ -1,0 +1,64 @@
+{
+  "extName": { "message": "Limpar dados do site" },
+  "extShortName": { "message": "Limpar dados" },
+  "extDescription": {
+    "message": "Limpe dados de navegação do site de nível superior da aba atual pela barra de ferramentas, menu de contexto ou opções personalizadas."
+  },
+  "actionTitle": { "message": "Limpar dados do site" },
+
+  "menuParent": { "message": "Limpar dados do site" },
+  "menuClearAndRefresh": { "message": "Limpar e atualizar" },
+  "menuClear": { "message": "Limpar" },
+  "menuClear3p": { "message": "Limpar incluindo cookies de terceiros" },
+  "menuStorageOnly": { "message": "Limpar só armazenamento" },
+  "menuCacheOnly": { "message": "Limpar só cache" },
+  "menuLocalStorageOnly": { "message": "Limpar só local storage" },
+
+  "notifyClearedTitle": { "message": "Dados do site removidos" },
+  "notifyClearedBody": { "message": "Os dados do site desta aba foram limpos." },
+  "notifyErrorTitle": { "message": "Não foi possível limpar" },
+  "notifyErrorUnsupportedBody": {
+    "message": "Esta página não permite limpar dados do site (use uma página web comum)."
+  },
+  "notifyErrorGenericBody": { "message": "Ocorreu um erro ao limpar os dados." },
+  "notifyNothingToClearBody": { "message": "Nenhum tipo de dado está ativado nas opções." },
+
+  "notifyOptionsSavedTitle": { "message": "Opções salvas" },
+  "notifyOptionsSavedBody": { "message": "Suas configurações foram atualizadas." },
+
+  "optionsPageTitle": { "message": "Limpar dados do site — Opções" },
+  "optionsHeading2": { "message": "Ação da barra de ferramentas" },
+  "optionsIntro": {
+    "message": "Escolha o que é limpo ao clicar no ícone da extensão. O menu de contexto usa combinações fixas e ignora estas caixas."
+  },
+  "sectionApp": { "message": "App" },
+  "sectionStorage": { "message": "Armazenamento" },
+  "sectionCache": { "message": "Cache" },
+  "sectionBehavior": { "message": "Comportamento" },
+  "sectionAdvanced": { "message": "Avançado" },
+
+  "optUnregisterSw": { "message": "Desregistrar service workers" },
+  "optLocalSession": { "message": "Armazenamento local e de sessão" },
+  "optLocalSessionHelp": {
+    "message": "Usa a API de dados de navegação; o armazenamento de sessão pode ser limpo junto conforme o Chrome."
+  },
+  "optIndexedDb": { "message": "IndexedDB" },
+  "optWebSql": { "message": "Web SQL" },
+  "optCookies": { "message": "Cookies (primeira parte)" },
+  "optThirdPartyCookies": { "message": "Cookies de terceiros" },
+  "optCacheStorage": { "message": "Cache storage" },
+  "optAppCache": { "message": "Application cache" },
+  "optRefreshAfterClear": { "message": "Recarregar a página após limpar (só barra de ferramentas)" },
+  "optRefreshAfterClearHelp": {
+    "message": "Se ativado, a aba atual recarrega após limpar com o ícone da extensão. O menu de contexto tem comportamento próprio em cada item."
+  },
+  "optHttpDiskCache": {
+    "message": "Também limpar cache HTTP em disco deste site (só barra de ferramentas)"
+  },
+  "optHttpDiskCacheDesc": {
+    "message": "Por omissão a limpeza é mais rápida porque não inclui o cache HTTP em disco do Chrome para o site. Ao ativar, essas entradas também são removidas, forçando mais recursos a serem obtidos de novo, mas a operação pode demorar vários segundos. Não altera os presets do menu de contexto."
+  },
+
+  "optionsSave": { "message": "Salvar" },
+  "optionsReset": { "message": "Restaurar padrões" }
+}

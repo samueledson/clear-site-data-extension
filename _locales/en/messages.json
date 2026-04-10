@@ -1,0 +1,64 @@
+{
+  "extName": { "message": "Clear site data" },
+  "extShortName": { "message": "Clear data" },
+  "extDescription": {
+    "message": "Clear browsing data for the current tab’s top-level site from the toolbar, context menu, or your own option presets."
+  },
+  "actionTitle": { "message": "Clear site data" },
+
+  "menuParent": { "message": "Clear site data" },
+  "menuClearAndRefresh": { "message": "Clear and refresh" },
+  "menuClear": { "message": "Clear" },
+  "menuClear3p": { "message": "Clear including third-party cookies" },
+  "menuStorageOnly": { "message": "Clear only storage" },
+  "menuCacheOnly": { "message": "Clear only cache" },
+  "menuLocalStorageOnly": { "message": "Clear only local storage" },
+
+  "notifyClearedTitle": { "message": "Site data removed" },
+  "notifyClearedBody": { "message": "Data for this tab’s site was cleared." },
+  "notifyErrorTitle": { "message": "Could not clear data" },
+  "notifyErrorUnsupportedBody": {
+    "message": "This page does not support clearing site data (use a normal web page)."
+  },
+  "notifyErrorGenericBody": { "message": "Something went wrong while clearing data." },
+  "notifyNothingToClearBody": { "message": "No data types are enabled in options." },
+
+  "notifyOptionsSavedTitle": { "message": "Options saved" },
+  "notifyOptionsSavedBody": { "message": "Your settings were updated." },
+
+  "optionsPageTitle": { "message": "Clear site data — Options" },
+  "optionsHeading2": { "message": "Toolbar action" },
+  "optionsIntro": {
+    "message": "Choose what is cleared when you click the extension icon. Context menu actions use fixed presets and ignore these checkboxes."
+  },
+  "sectionApp": { "message": "App" },
+  "sectionStorage": { "message": "Storage" },
+  "sectionCache": { "message": "Cache" },
+  "sectionBehavior": { "message": "Behavior" },
+  "sectionAdvanced": { "message": "Advanced" },
+
+  "optUnregisterSw": { "message": "Unregister service workers" },
+  "optLocalSession": { "message": "Local and session storage" },
+  "optLocalSessionHelp": {
+    "message": "Uses the browsing data API; session storage may be cleared together with site storage depending on Chrome."
+  },
+  "optIndexedDb": { "message": "IndexedDB" },
+  "optWebSql": { "message": "Web SQL" },
+  "optCookies": { "message": "Cookies (first-party)" },
+  "optThirdPartyCookies": { "message": "Third-party cookies" },
+  "optCacheStorage": { "message": "Cache storage" },
+  "optAppCache": { "message": "Application cache" },
+  "optRefreshAfterClear": { "message": "Reload page after clearing (toolbar only)" },
+  "optRefreshAfterClearHelp": {
+    "message": "When enabled, the active tab reloads after a successful clear from the extension icon. Context menu items each have their own behavior."
+  },
+  "optHttpDiskCache": {
+    "message": "Also clear HTTP disk cache for this site (toolbar only)"
+  },
+  "optHttpDiskCacheDesc": {
+    "message": "By default, clearing is faster because it skips Chrome’s heavy HTTP disk cache bucket for the site. Enabling this removes those cached responses too, so more assets are forced to download again, but the operation can take several seconds. Does not affect context menu presets."
+  },
+
+  "optionsSave": { "message": "Save" },
+  "optionsReset": { "message": "Restore defaults" }
+}

@@ -1,0 +1,20 @@
+Privacy policy — Clear site data (Chrome extension)
+
+Last updated: 2026-04-10
+
+This extension does not collect, store, or transmit personal information to the developer or third parties.
+
+What the extension does
+- When you use the toolbar icon or the context menu, it clears browsing data for the top-level website of the current tab using Chrome APIs (chrome.browsingData and, when applicable, chrome.cookies). Processing happens locally on your device.
+
+Data and permissions
+- The extension may read the current tab’s URL only to determine which site’s data to clear. URLs are not logged or sent to external servers by this extension.
+- Optional settings (which types of data to clear when using the toolbar icon) are stored in Chrome sync storage (chrome.storage.sync) if you are signed into Chrome and have sync enabled, subject to Google’s sync policies.
+
+Third parties
+- The extension does not sell data or use analytics SDKs. It does not share browsing data with the developer.
+
+Contact
+- Replace this line with your contact email or website before publishing.
+
+Host this document at a public HTTPS URL and enter that URL in the Chrome Web Store developer dashboard under Privacy practices.

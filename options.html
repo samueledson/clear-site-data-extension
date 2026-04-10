@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title></title>
+    <style>
+      :root {
+        color-scheme: light dark;
+        --border: #cbd5e1;
+        --muted: #64748b;
+        --bg: #f8fafc;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --border: #334155;
+          --muted: #94a3b8;
+          --bg: #0f172a;
+        }
+      }
+      body {
+        font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+        max-width: 40rem;
+        margin: 2rem auto;
+        padding: 0 1.25rem;
+        line-height: 1.45;
+        background: var(--bg);
+      }
+      h1 {
+        font-size: 1.5rem;
+        margin-bottom: 0.35rem;
+      }
+      h2 {
+        font-size: 1.25rem;
+        margin-bottom: 0.25rem;
+      }
+      .intro {
+        color: var(--muted);
+        font-size: 0.95rem;
+        margin: 0 0 1.5rem;
+      }
+      .field-desc {
+        color: var(--muted);
+        font-size: 0.9rem;
+        margin: 0 0 0.75rem 1.75rem;
+        line-height: 1.4;
+        max-width: 36rem;
+      }
+      fieldset {
+        border: 1px solid var(--border);
+        border-radius: 8px;
+        margin: 0 0 1rem;
+        padding: 0.75rem 1rem 1rem;
+      }
+      legend {
+        font-weight: 600;
+        padding: 0 0.35rem;
+      }
+      label.row {
+        display: flex;
+        align-items: flex-start;
+        gap: 0.5rem;
+        margin: 0.5rem 0;
+        cursor: pointer;
+      }
+      label.row input {
+        margin-top: 0.2rem;
+      }
+      .actions {
+        display: flex;
+        gap: 0.75rem;
+        margin-top: 1.25rem;
+      }
+      button {
+        padding: 0.45rem 0.9rem;
+        border-radius: 6px;
+        border: 1px solid var(--border);
+        background: transparent;
+        cursor: pointer;
+        font: inherit;
+      }
+      button.primary {
+        font-weight: 600;
+      }
+    </style>
+  </head>
+  <body>
+    <h1 id="heading">Clear site data — Options</h1>
+    <h2 id="heading2">Toolbar action</h2>
+    <p class="intro" id="intro">
+      Choose what is cleared when you click the extension icon. Context menu actions use fixed
+      presets and ignore these checkboxes.
+    </p>
+
+    <form id="form">
+      <fieldset>
+        <legend id="legendApp">App</legend>
+        <label class="row" for="opt-unregisterServiceWorkers">
+          <input
+            id="opt-unregisterServiceWorkers"
+            type="checkbox"
+            name="unregisterServiceWorkers"
+          />
+          <span id="lblUnregisterSw">Unregister service workers</span>
+        </label>
+      </fieldset>
+
+      <fieldset>
+        <legend id="legendStorage">Storage</legend>
+        <label class="row" for="opt-localAndSessionStorage">
+          <input
+            id="opt-localAndSessionStorage"
+            type="checkbox"
+            name="localAndSessionStorage"
+          />
+          <span id="lblLocalSession">Local and session storage</span>
+        </label>
+        <label class="row" for="opt-indexedDb">
+          <input id="opt-indexedDb" type="checkbox" name="indexedDb" />
+          <span id="lblIndexedDb">IndexedDB</span>
+        </label>
+        <label class="row" for="opt-webSql">
+          <input id="opt-webSql" type="checkbox" name="webSql" />
+          <span id="lblWebSql">Web SQL</span>
+        </label>
+        <label class="row" for="opt-cookies">
+          <input id="opt-cookies" type="checkbox" name="cookies" />
+          <span id="lblCookies">Cookies (first-party)</span>
+        </label>
+        <label class="row" for="opt-thirdPartyCookies">
+          <input
+            id="opt-thirdPartyCookies"
+            type="checkbox"
+            name="thirdPartyCookies"
+          />
+          <span id="lblThirdPartyCookies">Third-party cookies</span>
+        </label>
+      </fieldset>
+
+      <fieldset>
+        <legend id="legendCache">Cache</legend>
+        <label class="row" for="opt-cacheStorage">
+          <input id="opt-cacheStorage" type="checkbox" name="cacheStorage" />
+          <span id="lblCacheStorage">Cache storage</span>
+        </label>
+        <label class="row" for="opt-appCache">
+          <input id="opt-appCache" type="checkbox" name="appCache" />
+          <span id="lblAppCache">Application cache</span>
+        </label>
+      </fieldset>
+
+      <fieldset>
+        <legend id="legendBehavior">Behavior</legend>
+        <label class="row" for="opt-refreshAfterClear">
+          <input
+            id="opt-refreshAfterClear"
+            type="checkbox"
+            name="refreshAfterClear"
+          />
+          <span id="lblRefreshAfterClear">Reload page after clearing</span>
+        </label>
+      </fieldset>
+
+      <fieldset>
+        <legend id="legendAdvanced">Advanced</legend>
+        <label class="row" for="opt-httpDiskCache">
+          <input id="opt-httpDiskCache" type="checkbox" name="httpDiskCache" />
+          <span id="lblHttpDiskCache">Also clear HTTP disk cache for this site</span>
+        </label>
+        <p class="field-desc" id="descHttpDiskCache"></p>
+      </fieldset>
+
+      <div class="actions">
+        <button type="submit" class="primary" id="btnSave">Save</button>
+        <button type="button" id="btnReset">Restore defaults</button>
+      </div>
+    </form>
+
+    <script src="src/constants.js"></script>
+    <script src="options.js"></script>
+  </body>
+</html>
