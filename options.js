@@ -44,6 +44,8 @@ function applyI18n() {
   document.getElementById('descHttpDiskCache').textContent = t('optHttpDiskCacheDesc');
   document.getElementById('btnSave').textContent = t('optionsSave');
   document.getElementById('btnReset').textContent = t('optionsReset');
+  document.getElementById('footerAuthorLine').textContent = t('optionsFooterAuthor');
+  document.getElementById('footerGithubLabel').textContent = t('optionsFooterGithubLabel');
 }
 
 function readForm() {

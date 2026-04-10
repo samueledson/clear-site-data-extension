@@ -66,6 +66,24 @@
       label.row input {
         margin-top: 0.2rem;
       }
+      .page-footer {
+        margin-top: 2.5rem;
+        padding-top: 1.25rem;
+        border-top: 1px solid var(--border);
+        font-size: 0.9rem;
+        color: var(--muted);
+      }
+      .page-footer p {
+        margin: 0.35rem 0;
+      }
+      .page-footer a {
+        color: inherit;
+        text-decoration: underline;
+        text-underline-offset: 2px;
+      }
+      .page-footer a:hover {
+        color: CanvasText;
+      }
       .actions {
         display: flex;
         gap: 0.75rem;
@@ -175,6 +193,19 @@
         <button type="button" id="btnReset">Restore defaults</button>
       </div>
     </form>
+
+    <footer class="page-footer">
+      <p id="footerAuthorLine"></p>
+      <p>
+        <span id="footerGithubLabel"></span>
+        <a
+          href="https://github.com/samueledson/clear-site-data-extension"
+          target="_blank"
+          rel="noopener noreferrer"
+          id="footerGithubLink"
+          >https://github.com/samueledson/clear-site-data-extension</a>
+      </p>
+    </footer>
 
     <script src="src/constants.js"></script>
     <script src="options.js"></script>

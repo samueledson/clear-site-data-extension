@@ -60,5 +60,8 @@
   },
 
   "optionsSave": { "message": "Salvar" },
-  "optionsReset": { "message": "Restaurar padrões" }
+  "optionsReset": { "message": "Restaurar padrões" },
+
+  "optionsFooterAuthor": { "message": "Autor: Samuel Edson" },
+  "optionsFooterGithubLabel": { "message": "GitHub: " }
 }
